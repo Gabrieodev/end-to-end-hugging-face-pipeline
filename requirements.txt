@@ -1,0 +1,12 @@
+# Ingestão
+requests>=2.32
+python-dotenv>=1.0
+
+# Análise
+pandas>=2.2
+numpy>=2.0
+matplotlib>=3.9
+
+# Notebook
+jupyterlab>=4.2
+ipykernel>=6.29
