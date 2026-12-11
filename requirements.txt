@@ -10,3 +10,6 @@ matplotlib>=3.9
 # Notebook
 jupyterlab>=4.2
 ipykernel>=6.29
+
+# PostgreSQL
+psycopg2-binary>=2.9.10
